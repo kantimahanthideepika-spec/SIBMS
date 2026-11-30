@@ -1,0 +1,6 @@
+{
+  "name": "Smart Inventory & Business Management System",
+  "description": "Centralized ERP platform for inventory control, procurement, sales invoicing, P&L financial accounting, and sales forecasting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
